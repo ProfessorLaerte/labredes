@@ -207,7 +207,7 @@ Cada laboratório é avaliado com base em:
 
 ## 11. Uso de Inteligência Artificial
 
-Em conformidade com a Política de Integridade Acadêmica e Uso Responsável da Inteligência Artificial da Faculdade de Tecnologia (FT/UnB), aprovada pelo Conselho da FT em 30/09/2026, estabelecem-se as seguintes diretrizes:
+Em conformidade com a Política de Integridade Acadêmica e Uso Responsável da Inteligência Artificial da Faculdade de Tecnologia (FT/UnB), aprovada pelo Conselho da FT em 30/09/2026, e com a Resolução CNE/CP nº 1/2026, estabelecem-se as seguintes diretrizes:
 
 ### 11.1 Declaração Docente
 Declara-se que este material didático foi elaborado com apoio de ferramentas de inteligência artificial generativa (Claude, ChatGPT e Gemini), sob estrita supervisão, revisão técnica e responsabilidade do professor responsável.
@@ -222,3 +222,7 @@ Declara-se que este material didático foi elaborado com apoio de ferramentas de
   - Fabricar, adulterar ou simular saídas de comandos, capturas de telas e comandos ou evidências de laboratório;
   - Apresentar análises e conclusões elaboradas com o uso de IA sem reflexão, revisão ou contribuição intelectual própria;
   - Inserir dados sensíveis, credenciais de acesso ou informações confidenciais em plataformas públicas de IA.
+
+### 11.3 Garantias Institucionais
+- **Sem perfilização e monitoramento:** não são utilizados reconhecimento de emoções, *proctoring* ou perfilização de estudantes (Resolução CNE/CP nº 1/2026, art. 41).
+- **Resolução completa:** Diretrizes para a Utilização da Inteligência Artificial – IA na Educação Brasileira, em todos os níveis, etapas e modalidades de ensino. [acesse a resolução](https://www.gov.br/mec/pt-br/cne/2026/novembro-2026/rcp001_26.pdf)
