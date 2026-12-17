@@ -163,7 +163,13 @@ em que $\overline{N}$ é a média aritmética das notas (0,0 a 10,0) dos laborat
 Cada laboratório é avaliado com base em:
 - Execução correta, verificada pelos testes de aceite e de conectividade;
 - Qualidade dos relatórios técnicos e respostas às questões de análise;
-- Cumprimento dos prazos de entrega estabelecidos (cada dia de atraso desconta 5% da nota, até o limite de 50%).
+- Cumprimento dos prazos de entrega estabelecidos (regras na seção seguinte).
+
+### Prazos de entrega dos relatórios
+
+- **Entrega pelo Microsoft Teams** até as 23h59 do dia da aula seguinte.
+- **Atraso:** desconto de 10% por dia, até 50%, por no máximo 7 dias. Depois disso, nota zero. **Não será aceito trabalho após 7 dias de atraso.**
+- **Nenhum relatório é aceito após 12/07/2027.**
 
 ---
 
